@@ -10,14 +10,14 @@ spring:
       server:
         webmvc:
           routes:
-            - id: product-service
+            - id: productservice
               uri: lb://productservice
               predicates:
                 - Path=/api/products/**
               filters:
                 - StripPrefix=1
 
-            - id: order-service
+            - id: orderservice
               uri: lb://orderservice
               predicates:
                 - Path=/api/orders/**
