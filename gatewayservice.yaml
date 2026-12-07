@@ -11,14 +11,14 @@ spring:
         webmvc:
           routes:
             - id: productservice
-              uri: lb://productservice
+              uri: https://productservice-snz1.onrender.com/
               predicates:
                 - Path=/api/products/**
               filters:
                 - StripPrefix=1
 
             - id: orderservice
-              uri: lb://orderservice
+              uri: https://orderservice-8urn.onrender.com/
               predicates:
                 - Path=/api/orders/**
               filters:
